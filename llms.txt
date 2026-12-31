@@ -1,0 +1,54 @@
+# أشياء لا تعرفها عن الدمام والخبر والظهران
+
+> دليل مستقل عن الدمام والخبر والظهران في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-31
+- بيانات الأماكن بصيغة JSON: https://dammam.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [الدمام والخبر والظهران في يوم واحد](https://dammam.naifalduraywish.com/one-day.html): الدمام الصبح، والظهران الظهر، والخبر من العصر.
+- [أوقات وأسعار معالم الدمام والخبر والظهران في جدول واحد](https://dammam.naifalduraywish.com/hours-prices.html): كل رقم معه من قاله ومتى.
+- [وين تاكل في الخبر والدمام](https://dammam.naifalduraywish.com/where-to-eat.html): مدينة بحر، فابدأ من ثلاجة السمك.
+- [فطور في الخبر والدمام](https://dammam.naifalduraywish.com/breakfast.html): حلو ومالح في نفس اللقمة.
+- [كافيهات الخبر والظهران والدمام](https://dammam.naifalduraywish.com/cafes.html): الخبر الشمالية تمشيها من فنجان إلى فنجان.
+- [مع العيال في الخبر والدمام والظهران](https://dammam.naifalduraywish.com/kids.html): شي ينلمس الظهر، وركض على البحر العصر.
+- [أفضل وقت لزيارة الدمام والخبر، والفعاليات الجارية 2027](https://dammam.naifalduraywish.com/best-time.html): الحر ذروته يوليو، والكتمة ذروتها أغسطس وسبتمبر.
+- [كم يبعد مطار الدمام عن الخبر والظهران؟](https://dammam.naifalduraywish.com/getting-around.html): المطار أبعد مما تظن، وأبعد الثلاث عنه الخبر.
+- [وش الفرق بين الدمام والخبر والظهران؟](https://dammam.naifalduraywish.com/dammam-khobar-dhahran.html): من الفضاء بقعة نور واحدة، وعلى الأرض ثلاث حكايات.
+
+## معالم
+- [إثراء في الظهران](https://dammam.naifalduraywish.com/ithra.html): ثلاثة أماكن تحت اسم واحد، وواحد منها يقفل بدري.
+- [بئر الخير في الظهران](https://dammam.naifalduraywish.com/prosperity-well.html): ست آبار قالت لا، والسابعة تأخرت 15 شهرًا.
+- [كورنيش الخبر](https://dammam.naifalduraywish.com/khobar-corniche.html): تمشي على أرض كانت بحرًا قبل أربعين سنة.
+- [كورنيش الدمام](https://dammam.naifalduraywish.com/dammam-corniche.html): 27 كيلومترًا، والسؤال وين توقف.
+- [قلعة تاروت ودارين](https://dammam.naifalduraywish.com/tarout-castle.html): قلعة على 600 متر، وتحتها ستة آلاف سنة.
+- [القطيف من الدمام](https://dammam.naifalduraywish.com/qatif.html): واحة على البحر، سوقها الكبير صار جزيرة.
+- [شاطئ نصف القمر](https://dammam.naifalduraywish.com/half-moon-bay.html): كثبان تنزل على البحر، والناس بينهما.
+- [سايتك ومتاحف الخبر والدمام](https://dammam.naifalduraywish.com/scitech-museums.html): أربعة أماكن مسقوفة، واسأل عن ثلاثة منها قبل ما تطلع.
+- [جسر الملك فهد إلى البحرين](https://dammam.naifalduraywish.com/king-fahd-causeway.html): 25 كيلومترًا، وأكثر من نصفها ما هو جسر.
+
+## فصول الدليل
+- [الرئيسية](https://dammam.naifalduraywish.com/): البداية والخريطة والبحر شهرًا بشهر
+- [أسئلة عن الدمام والخبر والظهران](https://dammam.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم المدن الثلاث](https://dammam.naifalduraywish.com/landmarks.html): 28 معلمًا بمواعيدها
+- [قبل ما تجي](https://dammam.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://dammam.naifalduraywish.com/eat.html): 54 مكانًا للأكل والقهوة
+- [السفرة الشرقية](https://dammam.naifalduraywish.com/food.html): 18 صنفًا ومتى تؤكل
+- [الأرض والأثر](https://dammam.naifalduraywish.com/history.html): القبة والمدافن والزيت
+- [البحر وأهله](https://dammam.naifalduraywish.com/nature.html): القرم والطير والكثبان
+- [الجديد والفعاليات](https://dammam.naifalduraywish.com/new.html): وش شغال ووش قادم
+- [المدن بالأرقام](https://dammam.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الصنعة والعادات](https://dammam.naifalduraywish.com/people.html): البحر والحرف والكلمات
+- [وش تاخذ معك](https://dammam.naifalduraywish.com/products.html): 19 شيئًا ووين تلقاها
+- [المسارات](https://dammam.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://dammam.naifalduraywish.com/secrets.html): 26 معلومة قصيرة
+- [المجتمع](https://dammam.naifalduraywish.com/society.html): التعليم والرياضة والشاشة
+- [الحكاية](https://dammam.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الجولة](https://dammam.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://dammam.naifalduraywish.com/trip.html): خطة على مقاسك
+- [البئر 7](https://dammam.naifalduraywish.com/well.html): النزول من السطح إلى الزيت
+- [عن الدليل](https://dammam.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

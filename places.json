@@ -1,0 +1,712 @@
+{
+ "city": "الدمام والخبر والظهران",
+ "updated": "2026-12-31",
+ "source": "https://dammam.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "souq-hob",
+   "name": "سوق الحب",
+   "area": "وسط الدمام القديم، قرب حي الدواسر",
+   "about": "شارع 18 اسمه الأول، والناس سمّوه سوق الحب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AD%D8%A8%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/landmarks.html",
+   "note": "مفتوح طول السنة من الصباح إلى آخر المساء، بحسب عرب نيوز في 2024"
+  },
+  {
+   "id": "dammam-corniche",
+   "name": "كورنيش الدمام والبحيرة",
+   "area": "ساحل الدمام",
+   "about": "27 كيلو، ووراء الطريق بحيرة صنعها البحر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/dammam-corniche.html",
+   "note": "مفتوح كل وقت وبدون تذكرة"
+  },
+  {
+   "id": "marjan",
+   "name": "جزيرة المرجان",
+   "area": "آخر الكاسر الجنوبي، كورنيش الدمام",
+   "about": "جزيرة مدورة قطرها 300 متر، وفي وسطها ملوية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/dammam-corniche.html"
+  },
+  {
+   "id": "khor-dammam",
+   "name": "خور الدمام",
+   "area": "ساحل الدمام",
+   "about": "أحدث ممشى على بحر الدمام، من ديسمبر 2026",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%88%D8%B1%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/dammam-corniche.html",
+   "note": "المرحلة الأولى دُشنت في ديسمبر 2026. ما ذكرت الصحيفة مواعيد ولا رسوم"
+  },
+  {
+   "id": "heritage-village",
+   "name": "القرية التراثية",
+   "area": "حي الشاطئ، الدمام",
+   "about": "خمسة أدوار، والمطعم وسط المتحف",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/scitech-museums.html",
+   "note": "يوميًا من 12 ظهرًا إلى 12 ليلًا، والخميس والجمعة إلى 1 ليلًا، والدخول بدون تذكرة، بحسب روح السعودية"
+  },
+  {
+   "id": "culture-house",
+   "name": "بيت الثقافة بالدمام",
+   "area": "مبنى المكتبة العامة، الدمام",
+   "about": "أول بيت ثقافة في المملكة فتح هنا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9",
+   "page": "https://dammam.naifalduraywish.com/scitech-museums.html",
+   "note": "مفتوح منذ مايو 2024. المواعيد ما نشرتها المصادر التي قرأناها"
+  },
+  {
+   "id": "dammam-station",
+   "name": "محطة القطار والميناء",
+   "area": "حي عبدالله فؤاد، الدمام",
+   "about": "الميناء وسكة الحديد كانا مشروعًا واحدًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D8%B7%D8%A9%20%D9%82%D8%B7%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/getting-around.html",
+   "note": "المحطة تعمل مع مواعيد القطارات، والميناء مغلق على الزوار",
+   "geo": [
+    26.4125,
+    50.1275
+   ]
+  },
+  {
+   "id": "kfia-mosque",
+   "name": "مطار الملك فهد ومسجده",
+   "area": "36 كيلو من وسط الدمام",
+   "about": "مطار بمساحة 776 كيلو مربع، ومسجد مدور في وسطه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/getting-around.html",
+   "note": "المطار يعمل كل يوم. تأكد من رحلتك من شركة الطيران قبل تطلع"
+  },
+  {
+   "id": "king-khalid-street",
+   "name": "شارع الملك خالد",
+   "area": "وسط الخبر القديم",
+   "about": "كان الشارع الرابع من البحر، واسمه شانزليزيه السعودية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/khobar-corniche.html",
+   "note": "شارع مفتوح كل وقت"
+  },
+  {
+   "id": "khobar-pier",
+   "name": "فرضة الخبر القديمة",
+   "area": "ساحل الخبر القديم",
+   "about": "أول شحنة نفط سعودي طلعت من هنا، قبل رأس تنورة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/prosperity-well.html",
+   "note": "الباقي منه يُشاهد من الساحل، وما فيه مبنى يُدخل"
+  },
+  {
+   "id": "khobar-corniche",
+   "name": "كورنيش الخبر",
+   "area": "الواجهة البحرية، الخبر",
+   "about": "تمشي على بحر مردوم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/khobar-corniche.html",
+   "note": "مفتوح كل وقت وبدون تذكرة"
+  },
+  {
+   "id": "water-tower",
+   "name": "برج مياه الخبر",
+   "area": "جزيرة شمال كورنيش الخبر",
+   "about": "ليس برج مراقبة، هذا خزان المدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%AC%20%D9%85%D9%8A%D8%A7%D9%87%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/khobar-corniche.html"
+  },
+  {
+   "id": "aramco-stadium",
+   "name": "ملعب أرامكو",
+   "area": "الخبر",
+   "about": "شكله من الدوامات التي قبال ساحل الخبر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%84%D8%B9%D8%A8%20%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/landmarks.html",
+   "note": "يفتح في المباريات والفعاليات. وفي أول مباراة فتحوا المدرجات السفلية فقط، والسعة تزيد بالتدريج"
+  },
+  {
+   "id": "scitech",
+   "name": "سايتك",
+   "area": "كورنيش الخبر",
+   "about": "أول قبة سينما علمية في المملكة على الكورنيش",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%A7%D9%8A%D8%AA%D9%83%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%B3%D9%84%D8%B7%D8%A7%D9%86%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/scitech-museums.html",
+   "note": "المواعيد والتذاكر ما لقيناها في صفحة حديثة، فاسأل قبل المشوار"
+  },
+  {
+   "id": "ithra",
+   "name": "إثراء",
+   "area": "غرب الظهران",
+   "about": "75 ألف أنبوب، وكل أنبوب عليه رقم مكانه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A5%D8%AB%D8%B1%D8%A7%D8%A1%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A7%D9%86",
+   "page": "https://dammam.naifalduraywish.com/ithra.html",
+   "note": "الأحد مغلق. الإثنين إلى الخميس والسبت 11:30 صباحًا إلى 9 مساءً، والجمعة 1 ظهرًا إلى 9 مساءً. من موقعه، ديسمبر 2026"
+  },
+  {
+   "id": "ithra-library",
+   "name": "مكتبة إثراء",
+   "area": "داخل إثراء، الظهران",
+   "about": "389 ألف كتاب يمر الناس من جنبها إلى المتحف",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A5%D8%AB%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A7%D9%86",
+   "page": "https://dammam.naifalduraywish.com/ithra.html",
+   "note": "بمواعيد إثراء، والأحد مغلق"
+  },
+  {
+   "id": "energy-exhibit",
+   "name": "معرض الطاقة",
+   "area": "جنب مبنى إثراء، الظهران",
+   "about": "بدأ معرضًا يمشي من مدينة لمدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9%20%D8%A5%D8%AB%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A7%D9%86",
+   "page": "https://dammam.naifalduraywish.com/ithra.html",
+   "note": "يغلق قبل إثراء بساعتين، والأحد مغلق. عرب نيوز في 2022 و2023 كتبت أن دخوله مجاني، وموقعه ما يذكر سعرًا"
+  },
+  {
+   "id": "well-7",
+   "name": "بئر الدمام رقم 7",
+   "area": "جبل الظهران",
+   "about": "ست آبار قبلها خيبت الظن",
+   "map": null,
+   "page": "https://dammam.naifalduraywish.com/prosperity-well.html",
+   "note": "ما لقينا صفحة رسمية تفتح الموقع للزوار، فاعتبرها قصة تعرفها ولا تروح لها"
+  },
+  {
+   "id": "kfupm",
+   "name": "جامعة الملك فهد للبترول والمعادن",
+   "area": "جبل الظهران",
+   "about": "البرج الذي تحسبه منارة خزان ماء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A7%D9%86",
+   "page": "https://dammam.naifalduraywish.com/prosperity-well.html",
+   "note": "الدخول بجولة عامة مفتوحة لأي أحد، الأربعاء كل أسبوعين، بالتسجيل في موقع الجامعة",
+   "geo": [
+    26.307,
+    50.1433
+   ]
+  },
+  {
+   "id": "old-airport",
+   "name": "صالة مطار الظهران القديمة",
+   "area": "الظهران",
+   "about": "انطبعت على فلوسنا، وما أحد يدخلها اليوم",
+   "map": null,
+   "page": "https://dammam.naifalduraywish.com/landmarks.html",
+   "note": "مغلقة على الزوار، داخل منطقة ممنوعة. ولا تصور حولها"
+  },
+  {
+   "id": "burial-mounds",
+   "name": "مدافن الظهران",
+   "area": "جنوب الظهران",
+   "about": "ناس من زمن دلمون دفنوا هنا قبل النفط بأربعة آلاف سنة",
+   "map": null,
+   "page": "https://dammam.naifalduraywish.com/landmarks.html",
+   "note": "ما فيه زيارة. جزء منه داخل منطقة ممنوعة، وجزء أكله العمران"
+  },
+  {
+   "id": "causeway",
+   "name": "جسر الملك فهد",
+   "area": "من العزيزية جنوب الخبر إلى الجسرة في البحرين",
+   "about": "في نصه جزيرة، نصفها سعودي ونصفها بحريني",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF",
+   "page": "https://dammam.naifalduraywish.com/king-fahd-causeway.html",
+   "note": "آخر ما قرأناه يقول إنه يعمل في الاتجاهين، أكتوبر 2026، وأخبار المؤسسة في ديسمبر عادية"
+  },
+  {
+   "id": "half-moon",
+   "name": "شاطئ نصف القمر",
+   "area": "جنوب الظهران والخبر",
+   "about": "كثبان ورمل وماء في مكان واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B7%D8%A6%20%D9%86%D8%B5%D9%81%20%D8%A7%D9%84%D9%82%D9%85%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/half-moon-bay.html",
+   "note": "الشاطئ العام مفتوح، بحسب اليوم في يوليو 2026. وفيه أجزاء خاصة بمنتجعات وشركات",
+   "geo": [
+    26.17,
+    50.032
+   ]
+  },
+  {
+   "id": "taybeen",
+   "name": "متحف الطيبين",
+   "area": "حي سكني في العزيزية، الخبر",
+   "about": "بيت عائلة صار بقالة الثمانينات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%D9%8A%D8%A9",
+   "page": "https://dammam.naifalduraywish.com/scitech-museums.html",
+   "note": "كتبت عنه عرب نيوز في مارس 2026. القسم الداخلي بتذكرة، والمواعيد والسعر ما ذكرتهما"
+  },
+  {
+   "id": "tarout-castle",
+   "name": "قلعة تاروت",
+   "area": "بلدة تاروت، جزيرة تاروت",
+   "about": "600 متر مربع فوق تل عمره ستة آلاف سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%AA%D8%A7%D8%B1%D9%88%D8%AA",
+   "page": "https://dammam.naifalduraywish.com/tarout-castle.html",
+   "note": "ما لقينا صفحة حديثة تقول إن الدخول مفتوح. مشروع تطوير الجزيرة شغال إلى ديسمبر 2026"
+  },
+  {
+   "id": "darin",
+   "name": "دارين",
+   "area": "جنوب جزيرة تاروت",
+   "about": "كان فيها مطار، ووقف سنة 1932",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%B1%D9%8A%D9%86%20%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%AA%D8%A7%D8%B1%D9%88%D8%AA",
+   "page": "https://dammam.naifalduraywish.com/tarout-castle.html",
+   "note": "البلدة والساحل مفتوحان. القلعة ووسط البلدة تحت الترميم"
+  },
+  {
+   "id": "fish-island",
+   "name": "جزيرة الأسماك",
+   "area": "خور تاروت، القطيف",
+   "about": "جزيرة كاملة صنعوها للسمك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81",
+   "page": "https://dammam.naifalduraywish.com/qatif.html",
+   "note": "مواعيدها ما ذكرتها المصادر. وموقع سوق الخميس القديم تحت البناء، ما فيه سوق تزوره"
+  },
+  {
+   "id": "sihat-mangrove",
+   "name": "قرم سيهات",
+   "area": "ساحل سيهات، بين الدمام والقطيف",
+   "about": "غابة واقفة في ماء البحر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%8A%D9%87%D8%A7%D8%AA%20%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%B3%D9%8A%D9%87%D8%A7%D8%AA",
+   "page": "https://dammam.naifalduraywish.com/qatif.html",
+   "note": "منطقة ساحلية مفتوحة، وما فيها مركز زوار نعرفه"
+  },
+  {
+   "id": "k-oi",
+   "name": "أوي (Oi)",
+   "area": "الخبر الشمالية",
+   "about": "المكان مستأجر من الفنانة نبيلة البسام، وشرطها أن قطعها القديمة تبقى في أماكنها وما يلمسها أحد. تفطر وعندك باب هندي أثري، وجاره معرض «التراث العربي» المفتوح من 1979.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Oi%20Al%20Khobar%20Al%20Shamalia",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "يوميًا 7:30 صباحًا إلى 11 مساءً (سبتمبر 2025)"
+  },
+  {
+   "id": "k-momas",
+   "name": "موماز جاردن",
+   "area": "الخبر الشمالية، ولهم فرع في الدمام",
+   "about": "عائلة سعودية بدأت من فندق صغير في الدمام عام 2013، ثم أخذت فللًا متجاورة في الخبر الشمالية ورممتها بروح السبعينات. الأم على المنيو والعيال على الباقي، وفي الزاوية شجرة تعلّق عليها أمنيتك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Moma%27s%20Garden%20Al%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "يوميًا 8 صباحًا إلى 3:30 عصرًا (سبتمبر 2025)"
+  },
+  {
+   "id": "k-maramia",
+   "name": "مرامية",
+   "area": "الخبر الشمالية",
+   "about": "فيلا قديمة صارت بيت شاهي، وفي حوشها شجرة كتبت صاحبة المحل في عقد الإيجار أنها ما تُقلع. الشاهي أنواع، ومعه آيسكريم باللومي والرمان والمانجو.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Maramia%20Tea%20Al%20Khobar%20Al%20Shamalia",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-marsa",
+   "name": "المرساة",
+   "area": "شارع الأمير سعد",
+   "about": "جلساته بسيطة وسمكه المشوي هو اللي يجيب الناس. تختار سمكتك بالوزن وتحدد طريقة طبخها، وقسم العائلات يزدحم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "12 ظهرًا إلى 10:45 مساءً حسب دليل محدّث في ديسمبر 2026"
+  },
+  {
+   "id": "k-pasalubong",
+   "name": "باسالوبونغ",
+   "area": "الخبر الشمالية",
+   "about": "مخبز فلبيني عمره فوق 20 سنة، واسمه الكلمة اللي يسمّون فيها هدية المسافر لأهله. خذ كرات بوتشي بالسمسم محشية يام بنفسجي، ومعها ليتشي فلان، قريب من الكريم كراميل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pasalubong%20Filipino%20Bakery%20Al%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-pattis",
+   "name": "باتي",
+   "area": "الخبر الشمالية",
+   "about": "من 1985، وكان اسمه «باتي فرانس». فكرة سعودية من أول يوم، ومن أوائل الأماكن في المنطقة اللي جمعت الأكل الأوروبي مع جلسة غير رسمية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pattis%20Al%20Khobar%20Al%20Shamalia",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-sanbok",
+   "name": "السنبوك",
+   "area": "كورنيش الخبر الجنوبي",
+   "about": "بيت سمك على البحر من 1989. توقف قدام الثلاجة وتختار سمكتك وتقول كيف تبيها، والطبخ عندهم 19 طريقة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Sanbok%20Restaurant%20Al%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-robyan",
+   "name": "بيت الروبيان",
+   "area": "حي الفوازية، الطريق الجنوبي قرب جسر البحرين",
+   "about": "مبنى كبير على البحيرة في طرف الخبر الجنوبي، فيه حوض سمك ومنيو من 131 صنفًا يخلط اللبناني بالهندي بالسعودي. مناسب لأهل السفر إلى البحرين أو الراجعين منها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bait%20AlRobyan%20Al%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "12 ظهرًا إلى 1 بعد منتصف الليل"
+  },
+  {
+   "id": "k-zad",
+   "name": "زاد البحارة",
+   "area": "مدينة العمال، شارع الأمير مقرن",
+   "about": "مطعم سمك يشتغل بساعات السوق: يفتح الصبح ويقفل المغرب. تختار السمكة بعينك ويشوونها أو يقلونها على الطريقة الشعبية، ومعها رز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B2%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A8%D8%AD%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "من الصباح إلى 6 مساءً"
+  },
+  {
+   "id": "k-balaleet",
+   "name": "بلاليط",
+   "area": "الخبر الشمالية",
+   "about": "خشب قديم وزوالي وإضاءة هادية، والطلب على اسم المحل: بلاليط، شعيرية تجمع الحالي والمالح. ومن المنيو شباتي بالجبن وشيبس عمان، وكرك وعصيدة ومصبب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%84%D8%A7%D9%84%D9%8A%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-marfa",
+   "name": "مرفأ",
+   "area": "الخبر الشمالية",
+   "about": "مقهى يطل على أرض مجمع الشعلة اللي احترق قبل سنين. فوقه مقر مبادرة «تنفس»، تنظم جولات مشي تعرّف الناس على الخبر القديمة على الأقدام.",
+   "map": "https://www.google.com/maps/search/?api=1&query=marfa%20speciality%20coffee%20%D9%85%D8%B1%D9%81%D8%A3%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-tarfay",
+   "name": "ترفي",
+   "area": "الخبر الشمالية",
+   "about": "فتحته مبدعة سعودية في 2023 وملأته شغل يد وكتب، وفيه ورش أختام وقصاقيص. كيكتهم المعروفة مربعة وفي زاويتها قلب أحمر صغير، يسمونها «كيكة قلب الخبر».",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tarfay%20cafe%20Al%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-qaf",
+   "name": "محمصة قاف",
+   "area": "حي العليا، قريب من الظهران مول",
+   "about": "من أوائل المقاهي السعودية المختصة في الشرقية، فتحت في 2016 وشعارها حرف القاف. شبابيك واسعة وورد طبيعي على كل طاولة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Qaf%20Coffee%20Roasters%20Al%20Khobar%20Olaya",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-messier",
+   "name": "محمصة مسيير 82",
+   "area": "الخبر الشمالية",
+   "about": "محمصة صغيرة وبسيطة، وكل شغلها على الفنجان. جرّب المقطرة الباردة بمحصول أوغندي فيه شوكولاتة ومكسرات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Messier%2082%20Coffee%20Roaster%20Al%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-kasgobn",
+   "name": "كاس جبن",
+   "area": "بدأ في الخبر وله فروع، منها الظهران",
+   "about": "الاسم من كاسة الجبن السايل اللي كنا نغسلها إذا خلصت ونشرب فيها الشاهي. ساندويتشات مدرسة بلا أطراف، وكتب ثانوية قديمة على الرفوف، وأغلب المنيو بسعر خفيف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D8%B3%20%D8%AC%D8%A8%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A7%D9%86",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-orenda",
+   "name": "أوريندا",
+   "area": "الظهران",
+   "about": "كوكي حساوي بالتمر والمكسرات والهيل، والقهوة في كوب خزف. فوق جلسة تشبه البيت توصلها بدرج أخضر حلزوني، وأعلاها مصلى وسطح خارجي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Orenda%20Coffee%20Hub%20Dhahran",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "6 صباحًا إلى منتصف الليل، والخميس والجمعة إلى 1 (يناير 2026)"
+  },
+  {
+   "id": "k-ornj",
+   "name": "أورنج (Ornj)",
+   "area": "الظهران، بجوار أسواق التميمي",
+   "about": "محل عصير صغير يفوتك لو ما انتبهت. العصير بلا سكر ولا نكهات، وصحن الأساي تبنيه بنفسك وتحط فوقه حلاوة طحينية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ornj%20Dhahran",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-ithra",
+   "name": "مقاهي إثراء",
+   "area": "داخل مركز إثراء",
+   "about": "بين المتحف والمكتبة تلقى مخبز برونزويك وكانتينا ونوش، فتقدر تقضي نهارك كله هناك بلا ما تطلع. ريحة الخبز توصلك قبل ما تشوف المحل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ithra%20King%20Abdulaziz%20Center%20for%20World%20Culture",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "الاثنين إلى الخميس والسبت 11:30 صباحًا إلى 9 مساءً، الجمعة من 1 ظهرًا"
+  },
+  {
+   "id": "k-razzah",
+   "name": "رزة",
+   "area": "الخبر",
+   "about": "بيت شاهي على جدرانه صور كبيرة لشوارع الخبر القديمة. اطلب الشاهي الحائلي بالنعناع يجيك في إبريق زجاج، ومعه خبز خلية النحل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Razzah%20Al%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-larder",
+   "name": "ذا لاردر",
+   "area": "منتجع راديسون بلو، نصف القمر",
+   "about": "مطعم منتجع على شاطئ نصف القمر، وفي منيوه كبسة ومجبوس وهريس مع أكل عالمي. الجلسة تطل على المسبح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Radisson%20Blu%20Resort%20Al%20Khobar%20Half%20Moon%20Bay",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-fawar",
+   "name": "الفوار",
+   "area": "الخبر الشمالية",
+   "about": "محل شاورما ضيق بلا كراسي، والطابور قدامه عادي. خذ سندويتشك وكمّل على الكورنيش، مثل ما يسوون أهلها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "k-royalgulf",
+   "name": "الخليج الصيني",
+   "area": "الراشد مول، حي العليا",
+   "about": "أيام الطفرة فتح مطعم بهذا الاسم في شمال الخبر. اليوم تلقى الاسم في الراشد مول، ويوصف بأنه أقدم مطعم صيني مستمر في المدينة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Royal%20Gulf%20Chinese%20Restaurant%20Al%20Rashid%20Mall%20Khobar",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-heritage-village",
+   "name": "القرية التراثية",
+   "area": "كورنيش الدمام، الشاطئ الغربي",
+   "about": "بيت بحجم قلعة على الكورنيش: مطعم في أدواره الأولى، وفوقه متحف مليان أغراض قديمة، وعلى السطح مقهى يشوف البحر. اطلب مرقة العصيدة بلحم بلدي أو المضبي، واطلع للمتحف قبل ما يجهز الأكل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-fish-market",
+   "name": "سوق السمك المركزي بالدمام",
+   "area": "حي العنود",
+   "about": "عادة قديمة عند عوايل الدمام: يوم الجمعة يبدأ من سوق السمك. تختار سمكتك، ينظفونها، وفيه من يشويها لك في السوق نفسه. الصباح المبكر أحلى للبضاعة، ووسط الأسبوع أرحم للسعر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D9%85%D9%83%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-darwazat-sayyad",
+   "name": "دروازة الصياد البحري",
+   "area": "شارع أبو هريرة، حي الزهور",
+   "about": "الدروازة هي البوابة الكبيرة بكلام أهل الخليج، والمطعم ماشي على اسمه بديكور قديم. القائمة بحرية خليجية: مجبوس ومشخول ومطبق سمك وطاجن وروبيان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D8%A9%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-shrimp-house",
+   "name": "بيت الروبيان، الدمام",
+   "area": "شارع الخليج، حي الحمراء",
+   "about": "اسمه يختصر الموضوع: روبيان على كل شكل، وجنبه شوربة بحرية وسمبوسة مشكلة. جلساته مقسمة بخصوصية تريح العوايل، وساعاته تختلف من دليل لدليل فتأكد منها قبل ما تطلع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%8A%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-horyat-sharqia",
+   "name": "حورية الشرقية للأسماك",
+   "area": "حي الفيصلية",
+   "about": "مطعم سمك داخل الأحياء بعيد عن الكورنيش، وعليه قريب من 5 آلاف تقييم بمعدل 4.6. السمك مشوي أو مقلي مع رز، والروبيان المشوي من أكثر ما ينطلب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AD%D9%88%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-souq-hob-bites",
+   "name": "لقيمات سوق الحب",
+   "area": "سوق الحب، وسط الدمام القديمة",
+   "about": "السوق معروف بالملابس وتجهيز العرايس من الأربعينات، والأكل فيه على الواقف: شباك مقليات، لحم حار في خبز، عصير طازج وعربات. خذ صحنك للطاولات الدائرية ورا المحلات واقعد مع الناس.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AD%D8%A8%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-ana-starter",
+   "name": "أنا ستارتر",
+   "area": "المدينة الصناعية",
+   "about": "دكان خبز صغير ضايع بين المصانع. بدأت صاحبته عائشة العمير تخبز لعيالها خبز بلا خميرة سريعة، وكبرت الحكاية. دور على رغيف الحساوي المحشي تمر الأحساء، وتأكد من المتوفر في حسابهم قبل المشوار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ana%20Starter%20Sourdough%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-shrq",
+   "name": "شرق للقهوة المختصة",
+   "area": "أكثر من فرع في الدمام",
+   "about": "محمصة طلعت من المنطقة سنة 2020 وسمّت نفسها على جهتها. يحمصون بأنفسهم، وكل فرع له ديكور يخصه. جرّب كوكي الحساوي مع اللاتيه الإسباني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%82%20%D9%82%D9%87%D9%88%D8%A9%20%D9%85%D8%AE%D8%AA%D8%B5%D8%A9%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-cuz-balcony",
+   "name": "كز بالكوني",
+   "area": "سطح يطل على البحر",
+   "about": "سطح مشمس والبحر كله قدامك، وأهل المكان يستقبلونك كأنك من العيلة. صينية الفطور للمشاركة، ولحم بعجين بالجرجير والرمان، وكرك في إبريق أسود. الأطباق تخلص قبل الظهر، فلا تتأخر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cuz%20Balcony%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-beach-park",
+   "name": "بيتش بارك",
+   "area": "طريق الأمير محمد بن فهد، الشاطئ الشرقي",
+   "about": "على الموية مباشرة. بوفيه يجمع السمك بصوص الزبدة وشوربة بحرية ثقيلة مع أطباق سعودية وإيطالية، ومواقفه واسعة إذا كنتم أكثر من سيارة. أحلى جلساته من أكتوبر إلى أبريل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%8A%D8%AA%D8%B4%20%D8%A8%D8%A7%D8%B1%D9%83%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-mulia",
+   "name": "موليا",
+   "area": "طريق الأمير محمد بن فهد، الشاطئ الشرقي",
+   "about": "مطبخ شرقي أخذ 12 من 20 في دليل غولت وميلو لعام 2026. الباشا وعساكره هو اللي مدحه الناقد، وبعده أم علي. الصالة معتمة شوي، والشرفة الكبيرة المكيفة أحسن اختيار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mulia%20restaurant%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-solace",
+   "name": "سولاس",
+   "area": "طريق الخليج، حي المحمدية",
+   "about": "من 7 الصباح إلى 1 الليل، فالفطور عندهم على مهلك. نصه مطعم ونصه صالة شاي بكنب وجاز هادي، وفيه خاشابوري وصينية تركية ولبنة بزعتر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Solace%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-lumiere",
+   "name": "لوميير لاونج",
+   "area": "طريق الأمير محمد بن فهد، الشاطئ الشرقي",
+   "about": "جلسة شباب على الشاطئ أكثر منها عشاء رسمي: بيتزا وباستا وعصيرات وتراس مفتوح. دليل غولت وميلو أعطاه 11 من 20 في 2026، والبحر من التراس يعوض الباقي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Lumiere%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-oceana",
+   "name": "مطعم أوشيانا",
+   "area": "كورنيش الدمام، الشاطئ الغربي",
+   "about": "صيني وهندي على نفس الطاولة ومقابل البحر، وهذا مزاج الدمام اللي جمعها الشغل من كل مكان. فيه صالة مناسبات، والآراء عليه متفاوتة، فادخله للإطلالة وبرياني الروبيان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D9%88%D8%B4%D9%8A%D8%A7%D9%86%D8%A7%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-paragon",
+   "name": "باراغون كيرلا",
+   "area": "حي الدواسر",
+   "about": "أصله مطعم من كاليكوت في كيرلا يرجع لثلاثينات القرن الماضي، ولحق بأهل كيرلا إلى الدمام. اطلب برياني ملبار بالدجاج، وبعده السمك على طريقة كيرلا. انتبه للعنوان: فرع قديم باسم قريب في حي الخليج مقفل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Paragon%20Restaurant%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-royal-malabar",
+   "name": "مطعم رويال مالابار",
+   "area": "طريق الكورنيش",
+   "about": "أكثر من 200 طبق من جنوب الهند وشمالها، ومعها صيني وتايلندي. واندرلوق حاطه في قائمة الأكل الرخيص بالدمام، وعليه أكثر من 3 آلاف تقييم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%D9%85%D8%A7%D9%84%D8%A7%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-bukhari-mahdi",
+   "name": "بخاري مهدي فرج",
+   "area": "حي ابن خلدون",
+   "about": "مطعم شعبي داخل الحارة: دجاج على الفحم والحطب، برياني، ومعصوب ومنزلة للي يحب فطوره ثقيل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Bukhari%20Mehdi%20Faraj%20Restaurant%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-multaqa-rafidain",
+   "name": "مشويات ملتقى الرافدين",
+   "area": "فرع طيبة",
+   "about": "أكثر من 9 آلاف تقييم بمعدل 4.7، ورقم مثل هذا في مطعم مشويات ما يجي صدفة. لحوم على الفحم ورز ودجاج، ويستقبل الطلب المسبق للجمعات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D9%88%D9%8A%D8%A7%D8%AA%20%D9%85%D9%84%D8%AA%D9%82%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%AF%D9%8A%D9%86%20%D8%B7%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-macs",
+   "name": "ماكس إيتري",
+   "area": "شارع 18، حي السلام",
+   "about": "تكس مكس بلمسة من الجيران: أجنحة دجاج متبلة بعسل تمر الأحساء. الأضلاع المدخنة هي طلب المترددين عليه، والكورنيش على بعد مشية قصيرة إذا أخذتها سفري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%A7%D9%83%D8%B3%20Macs%20Eatery%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-qasr-madhbi",
+   "name": "قصر المضبي",
+   "area": "الدمام",
+   "about": "سلسلة شعبية بصحون كبيرة وسعر معقول، ومجلة واندرلست فضّلت فرع الدمام على غيره وعدّت مضبيه من أحسن اللي في المدينة. تعال جوعان ومعك أحد يشاركك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%B6%D8%A8%D9%8A%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-crosto",
+   "name": "كروستو",
+   "area": "الدمام",
+   "about": "مخبز بجلسة دافية: شكشوكة تركية، وروبيان بالقيقب يفاجئك مع الفطور، وأم علي على طريقتهم للختام. الخدمة على مهلها، فلا تجيه مستعجل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Crosto%20bakery%20Dammam",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-qatif-fish-island",
+   "name": "سوق جزيرة الأسماك بالقطيف",
+   "area": "جزيرة الأسماك، القطيف",
+   "about": "هنا يجي روبيان دارين والقطيف قبل ما يوصل الرياض، وفي ساحة المزاد ينباع بالثلاجة مو بالكيلو. موسم الروبيان يقفل آخر يناير 2027، والأحجام الكبيرة تطلع مع البرد. حتى لو ما تشتري، شوف المزاد مرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-farmers-ramis",
+   "name": "سوق المزارعين في دانة الرامس",
+   "area": "حديقة دانة الرامس، العوامية",
+   "about": "كل جمعة، 34 ركن وأكثر من 30 أسرة منتجة في الحديقة: عسل ودبس وخضار من المزارع لك مباشرة، وتلقى حتى ببايا مزروعة هنا. العيال عندهم ألعاب الحديقة وأنت تلف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A7%D9%85%D8%B3%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-bahriyat",
+   "name": "بحريات إكسبرس",
+   "area": "سيهات، وله فروع في الدمام والخبر",
+   "about": "صاحبه علي المسلم كبر على حكايات جده الصياد، وسمكه يجي كل يوم من سوق تاروت. في القائمة مجبوس ومطبق سمك بترتيب حديث.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%AD%D8%B1%D9%8A%D8%A7%D8%AA%20%D8%A5%D9%83%D8%B3%D8%A8%D8%B1%D8%B3%20%D8%B3%D9%8A%D9%87%D8%A7%D8%AA",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-slice-of-bread",
+   "name": "سلايس أوف بريد",
+   "area": "حي الجزيرة وحي الزهراء، القطيف",
+   "about": "ساوردو بالزيتون والأعشاب، ومعمول تمر، وقرص عقيلي بالزعفران والهيل مقطع لقيمات. أغلى من مخبز الحارة، والرغيف يبدأ من 34 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Slice%20of%20Bread%20Qatif",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-mashwa-balad",
+   "name": "مشوى البلد",
+   "area": "القطيف",
+   "about": "شاورما وأوصال وكباب وشيش طاووق. الشاورما المتوسطية يحطون معها رمان وجرجير، وكاتبة عرب نيوز فضّلت الدجاج على اللحم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D9%88%D9%89%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "d-bouzat-baqdash",
+   "name": "بوظة بقداش",
+   "area": "حي القلعة، القطيف",
+   "about": "بوظة شامية في الحي اللي كانت فيه قلعة القطيف القديمة. نكهات كثيرة وسعر خفيف، وتصلح ختام لجولة السوق والكورنيش.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%88%D8%B8%D8%A9%20%D8%A8%D9%82%D8%AF%D8%A7%D8%B4%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-gondola",
+   "name": "لا جندولا",
+   "area": "شارع 10، الخبر الشمالية",
+   "about": "إيطالي من دورين فتح في 1994، من نفس بيت السنبوك. بيتزا على الحطب، وصلصة طماطم يقولون إنها ما تغيرت من يوم فتح. زبائنه القدامى يرجعون له أكثر من اللي يدور الجديد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=La%20Gondola%20Al%20Khobar%20Al%20Shamalia",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "يوميًا 12 ظهرًا إلى 11:30 مساءً، بحسب واندرلوق"
+  },
+  {
+   "id": "m-ghazi",
+   "name": "غازي",
+   "area": "شارع الأمير فواز، الخبر الشمالية",
+   "about": "أكل باكستاني من أكثر من عشرين سنة: كراهي دجاج وبرياني ونهاري وحليم. والناس عليه كثير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ghazi%20Restaurant%20Al%20Khobar%20Prince%20Fawaz%20St",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "يوميًا 12 ظهرًا إلى 12 ليلًا، بحسب واندرلوق"
+  },
+  {
+   "id": "m-abo-saif",
+   "name": "شاي أبو سيف",
+   "area": "الظهران",
+   "about": "شاي حار وشاي مثلج وخفايف جنبه، وجلسات كثيرة برا. فتح قبل عشر سنين تقريبًا وله ناسه للحين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Abo%20Saif%20Tea%20Dhahran",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-lily-flowers",
+   "name": "ليلي للورد والقهوة",
+   "area": "قرب البوابة 3، الظهران مول",
+   "about": "تشتري الورد وتشرب قهوتك في نفس المشوار، وله زبائن ما يغيرونه. فيه فرع ثاني في الخبر سيتي ووك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Lily%20Flowers%20and%20Cafe%20Dhahran%20Mall",
+   "page": "https://dammam.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-black-cafe",
+   "name": "بلاك كافيه",
+   "area": "الخبر سيتي ووك، جهة الظهران",
+   "about": "على الزاوية وسهل يفوتك. الصالة فاتحة والطاولات صغيرة، والجلوس الأوسع برا، ومع كل طلب قنينة ماء مجانية. اللاتيه الإسباني المثلج كان بـ19 ريالًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Black%20Cafe%20Khobar%20City%20Walk",
+   "page": "https://dammam.naifalduraywish.com/eat.html",
+   "note": "6 صباحًا إلى 2 بعد منتصف الليل (يناير 2026)"
+  }
+ ]
+}
